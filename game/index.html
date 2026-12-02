@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ridge Grand Prix — a top-down racing game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10151c; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: sans-serif; }
+  h1 { color: #ffcf3d; font-size: 18px; margin: 6px 0 2px; letter-spacing: 1px; }
+  p { color: #c9d4e0; font-size: 13px; margin: 0 0 6px; }
+  canvas { background: #2f7a33; display: block; }
+  #status { color: #9fb0c3; font-size: 13px; margin: 4px 0 8px; min-height: 1em; }
+</style>
+</head>
+<body>
+<h1>EMBER RIDGE GRAND PRIX</h1>
+<p>Arrows / WASD to drive &middot; Space to brake &middot; R to recover &middot; P to pause &middot; Enter to start &middot; 3 laps, boost pads, ember gravel</p>
+<canvas id="game" width="1280" height="700"></canvas>
+<p id="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
